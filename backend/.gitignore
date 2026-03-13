@@ -1,0 +1,10 @@
+/node_modules
+Backend/node_modules/
+Backend/.env
+Backend/.env.local
+Backend/logs/
+Backend/tmp/
+Backend/npm-debug.log*
+Backend/yarn-debug.log*
+Backend/yarn-error.log*
+Backend/.DS_Store
