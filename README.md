@@ -86,9 +86,10 @@ Prescripto solves these problems by providing a centralized digital healthcare p
 
 # 📸 Project Preview
 
-## 🎥 Demo Video
+## 🎥 Linkedin
 
-https://www.youtube.com/watch?v=OFFczXaS94I
+
+
 
 ---
 
